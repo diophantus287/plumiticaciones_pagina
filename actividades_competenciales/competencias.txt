@@ -1,0 +1,75 @@
+Educación Primaria
+Competencias específicas de matemáticas
+Resolución de problemas
+1. Interpretar problemas
+- 1.1. Comprende el enunciado.
+- 1.2. Representa los datos.
+2. Resolver problemas
+- 2.1. Identifica y selecciona estrategias.
+- 2.2. Obtiene soluciones.
+- 2.3. Comprueba soluciones.
+- 2.4. Usa estrategias de cálculo mental.
+Razonamiento y prueba
+3. Razonamiento
+- 3.1. Elabora conjeturas.
+- 3.2. Plantea variantes de problemas.
+4. Pensamiento computacional
+- 4.1. Aplica pensamiento computacional.
+- 4.2. Usa herramientas tecnológicas.
+Conexiones
+5. Conexiones intra y extra matemáticas
+- 5.1. Conexiones dentro de las matemáticas.
+- 5.2. Conexiones de las matemáticas con otras materias y con la vida cotidiana.
+Representación y comunicación
+6. Usa el lenguaje matemático
+- 6.1. Reconoce y usa el lenguaje matemático.
+- 6.2. Representa y comunica procesos matemáticos.
+Destrezas socioafectivas
+7. Individual
+- 7.1. Gestión de emociones propias.
+- 7.2. Muestra actitud positiva ante las matemáticas y el error.
+8. Grupal
+- 8.1. Trabajo en equipo de forma respetuosa.
+- 8.2. Participa en las tareas asignadas en el trabajo en equipo.
+Competencias Primaria.pdf
+
+Educación Secundaria
+Competencias específicas de matemáticas
+Resolución de problemas
+1. Resuelve problemas
+- 1.1. Comprende el enunciado.
+- 1.2. Usa herramientas.
+- 1.3. Obtiene soluciones.
+2. Comprueba soluciones
+- 2.1. Comprueba soluciones.
+- 2.2. Comprueba validez de soluciones.
+Razonamiento y prueba
+3. Razonamiento
+- 3.1. Elabora conjeturas.
+- 3.2. Plantea variantes de problemas.
+- 3.3. Usa herramientas tecnológicas.
+4. Pensamiento computacional
+- 4.1. Aplica pensamiento computacional.
+- 4.2. Modeliza a partir de algoritmos.
+Conexiones
+5. Conexiones dentro de las matemáticas
+- 5.1. Conecta conocimientos matemáticos.
+- 5.2. Conecta procesos matemáticos.
+6. Conexiones fuera de las matemáticas
+- 6.1. Conecta con la vida cotidiana.
+- 6.2. Conecta con otras materias.
+- 6.3. Conoce la contribución de las matemáticas.
+Representación y comunicación
+7. Representación
+- 7.1. Representa conceptos y procesos matemáticos.
+- 7.2. Utiliza representaciones para resolver problemas.
+8. Comunicación
+- 8.1. Comunica conceptos de forma precisa.
+- 8.2. Reconoce y usa lenguaje matemático.
+Emocional
+9. Destrezas personales
+- 9.1. Gestiona emociones propias y ajenas ante las matemáticas.
+- 9.1.1. Muestra actitud positiva ante las matemáticas y ante el error.
+10. Destrezas grupales
+- 10.1. Colabora de forma activa y construye relaciones.
+- 10.2. Participa en las tareas asignadas en el trabajo en equipo.

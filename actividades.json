@@ -229,5 +229,27 @@
     "pdf": "",
     "contenido": "Vamos a construir casitas de colores. Cada casita estará formada por varios pisos, colocados uno encima de otro. Para cada piso podemos elegir uno de varios colores.\n\nPodemos repetir los colores en una misma casita.\n\nDos colores y dos pisos\n\nSupongamos que tenemos piezas de color azul y verde.\n\n¿Cuántas casitas diferentes podemos construir?\n\nDibuja o construye todas las posibilidades.\n\nOrganízalas de manera que no repitas ninguna.\n\nExplica cómo sabes que no te falta ninguna posibilidad.\n\nAñadimos un piso\n\nSeguimos teniendo dos colores, pero ahora las casitas tienen tres pisos.\n\n¿Cuántas casitas diferentes podemos construir?\n\nIntenta aprovechar lo que descubriste en el apartado anterior. ¿Y si tuvieran cuatro o cinco pisos?\n\nAñadimos un color\n\nAhora tenemos tres colores: azul, amarillo y verde.\n\nEmpieza construyendo casitas de dos pisos. Después, investiga qué ocurre cuando tienen tres o cuatro pisos.\n\nBusca una forma de calcular el número de casitas sin tener que dibujarlas todas.\n\nEl caso general\n\nImagina que disponemos de n colores diferentes y queremos construir casitas de m pisos.\n\n¿Cuántas casitas diferentes podremos construir?\n\nIntenta encontrar una regla que permita calcularlo y explica tu razonamiento.\n\n\n\n\nAmpliación: ¿y si el orden de los pisos no importa?\n\nHasta ahora hemos considerado diferentes, por ejemplo, estas dos casitas:\n\nVerde – azul – amarillo.\n\nVerde – amarillo – azul.\n\nPero vamos a cambiar las reglas: dos casitas serán iguales si tienen los mismos colores, aunque aparezcan en distinto orden.\n\nUtilizando los colores azul, amarillo y verde, ¿cuántas casitas diferentes podemos construir si tienen tres pisos?\n\nPuedes organizarlas según los colores que aparecen:\n\nLos tres pisos del mismo color.\n\nDos pisos de un color y uno de otro.\n\nLos tres pisos de colores diferentes.\n\nExplica cómo sabes que has encontrado todas las posibilidades.\n\nBuscamos una regla general\n\nInvestiga qué ocurre cuando tenemos n colores y queremos construir casitas de m pisos, pero el orden de los colores no importa.\n\n¿Puedes encontrar una forma de calcular cuántas casitas diferentes hay sin necesidad de dibujarlas todas?\n\nPista: ahora no importa el orden en el que aparecen los colores, sino cuántas veces aparece cada uno.\n\n\n\n\nActividad encontrada en el twitter de Carles Granell.",
     "referencia_web": "https://octaedro.com/libro/estadistica-combinatoria-i-probabilitat/"
+  },
+  {
+    "titulo": "Fracciones impropias con pattern blocks",
+    "descripcion": "Exploramos construcciones y las relacionamos con cada pattern block individual.",
+    "contenido_html": "Dado un triángulo formado por un hexágono y tres triángulos, debemos hallar su área en dos casos.<br><br>a) Un triángulo verde equivale a una unidad de área.<br>b) Un hexágono amarillo equivale a una unidad de área.",
+    "sentido": [
+      "de la medida"
+    ],
+    "proceso": [
+      "conexiones"
+    ],
+    "curso": [
+      "1º ESO"
+    ],
+    "material": [
+      "pattern blocks"
+    ],
+    "imagen": "imagenes/pattern-triangulo.jpg",
+    "enlace": "actividades/fracciones-impropias-con-pattern-blocks.html",
+    "pdf": "",
+    "contenido": "Dado un triángulo formado por un hexágono y tres triángulos, debemos hallar su área en dos casos.\n\na) Un triángulo verde equivale a una unidad de área.\nb) Un hexágono amarillo equivale a una unidad de área.",
+    "referencia_web": "https://www.media4math.com/library/Math-Example-Area-Pattern-Blocks-Example-1"
   }
 ]

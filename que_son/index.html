@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Qué son las Plumiticaciones? - Plumiticaciones</title>
+  <link rel="icon" href="../static/plumi_favicon.ico" sizes="any">
+  <style>
+    :root {
+      --bg: #EFEFF3;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #d1d5db;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .banner { 
+      display: block; 
+      width: 45%; 
+      min-width: 180px; 
+      height: auto; 
+      margin: 1rem auto;
+      cursor: pointer;
+    }
+    .banner:hover { opacity: 0.9; }
+    @media (max-width: 779px) {
+      .banner { width: 90%; min-width: 0; }
+    }
+    
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 0;
+      margin: 0;
+    }
+    
+    .nav-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+    
+    .nav-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #1a5f5f;
+      margin: 0;
+      flex: 0 0 auto;
+    }
+    
+    .nav-menu {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+    
+    .nav-menu a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      padding-bottom: 0.25rem;
+      transition: color 0.3s;
+    }
+    
+    .nav-menu a:hover {
+      color: var(--accent);
+    }
+    
+    .nav-menu a.active {
+      color: #1a5f5f;
+      border-bottom: 3px solid #1a5f5f;
+    }
+    
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    
+    h1 { 
+      margin: 1.5rem 0 1rem;
+      text-align: center;
+      color: #1a5f5f;
+    }
+    
+    .content-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0,0,0,.04);
+    }
+    
+    @media (max-width: 768px) {
+      .content-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+    
+    .image-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #f9fafb;
+      min-height: 300px;
+    }
+    
+    .image-section img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    
+    @media (max-width: 768px) {
+      .image-section {
+        min-height: 250px;
+      }
+    }
+    
+    .text-section {
+      padding: 2rem;
+    }
+    
+    .text-section h2 {
+      margin: 0 0 1rem;
+      color: #1a5f5f;
+      font-size: 1.5rem;
+    }
+    
+    .text-section p {
+      margin: 0 0 1rem;
+      line-height: 1.8;
+      color: var(--text);
+    }
+    
+    .text-section p:last-child {
+      margin-bottom: 0;
+    }
+    
+    .highlight {
+      color: #2563eb;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <a href="/" style="display: block; text-decoration: none;">
+    <img class="banner" src="../plumi_banner_reduc.jpg" alt="Plumiticaciones">
+  </a>
+  
+  <nav>
+    <div class="nav-content">
+      <h2 class="nav-title">Plumiticaciones</h2>
+      <ul class="nav-menu">
+        <li><a href="../" class="nav-link" data-page="home">Materiales manipulativos</a></li>
+        <li><a href="../actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
+        <li><a href="./" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+  <main class="wrap">
+    <h1>¿Qué son las Plumiticaciones?</h1>
+    
+    <div class="content-container">
+      <div class="image-section">
+        <img src="Pippi_red.jpg" alt="Pippi - Plumiticaciones">
+      </div>
+      
+      <div class="text-section">
+        <h2>Nuestro Objetivo</h2>
+        
+        <p>Las plumiticaciones son un enfoque innovador diseñado para <span class="highlight">despertar el interés de los alumnos por las matemáticas</span> de forma dinámica y participativa.</p>
+        
+        <p>Nuestro principal objetivo es que el aprendizaje matemático sea vivencial y significativo, utilizando <span class="highlight">materiales manipulativos</span> que permiten a los estudiantes experimentar las matemáticas de forma táctil y visual.</p>
+        
+        <p>A través de estas actividades, los alumnos no solo aprenden conceptos matemáticos, sino que desarrollan competencias clave como el <span class="highlight">razonamiento</span>, la <span class="highlight">resolución de problemas</span> y el <span class="highlight">pensamiento creativo</span>.</p>
+        
+        <p>Creemos que cuando los estudiantes pueden <span class="highlight">tocar, manipular y experimentar</span> con las matemáticas, el aprendizaje se vuelve más profundo, duradero y, sobre todo, ¡más divertido!</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.querySelector('[data-page="que-son"]').classList.add('active');
+  </script>
+</body>
+</html>

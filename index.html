@@ -22,10 +22,72 @@
       background: var(--bg);
       color: var(--text);
     }
-    .banner { display: block; width: 45%; min-width: 180px; height: auto; margin: 1rem auto; }
+    .banner { 
+      display: block; 
+      width: 45%; 
+      min-width: 180px; 
+      height: auto; 
+      margin: 1rem auto;
+      cursor: pointer;
+    }
+    .banner:hover { opacity: 0.9; }
     @media (max-width: 779px) {
       .banner { width: 90%; min-width: 0; }
     }
+    
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 0;
+      margin: 0;
+    }
+    
+    .nav-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+    
+    .nav-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #1a5f5f;
+      margin: 0;
+      flex: 0 0 auto;
+    }
+    
+    .nav-menu {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+    
+    .nav-menu a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      padding-bottom: 0.25rem;
+      transition: color 0.3s;
+    }
+    
+    .nav-menu a:hover {
+      color: var(--accent);
+    }
+    
+    .nav-menu a.active {
+      color: #1a5f5f;
+      border-bottom: 3px solid #1a5f5f;
+    }
+    
     .wrap {
       max-width: 1100px;
       margin: 0 auto;
@@ -148,7 +210,21 @@
   </style>
 </head>
 <body>
-  <img class="banner" src="static/plumi_banner.jpg" alt="Plumiticaciones">
+  <a href="/" style="display: block; text-decoration: none;">
+    <img class="banner" src="plumi_banner_reduc.jpg" alt="Plumiticaciones">
+  </a>
+  
+  <nav>
+    <div class="nav-content">
+      <h2 class="nav-title">Plumiticaciones</h2>
+      <ul class="nav-menu">
+        <li><a href="/" class="nav-link" data-page="home">Materiales manipulativos</a></li>
+        <li><a href="actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
+        <li><a href="que_son/" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
+      </ul>
+    </div>
+  </nav>
+  
   <main class="wrap">
     <div class="toolbar">
       <input id="search" class="search" type="search" placeholder="Buscar por título, descripción o etiquetas">
@@ -185,12 +261,20 @@
         activities = data;
         renderFilters();
         renderCards();
+        setActiveNav();
       })
       .catch(() => {
         countEl.textContent = "No se pudo cargar el archivo actividades.json";
       });
 
     searchInput.addEventListener("input", renderCards);
+
+    function setActiveNav() {
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+      });
+      document.querySelector('[data-page="home"]').classList.add('active');
+    }
 
     function renderFilters() {
       filtersEl.innerHTML = "";
