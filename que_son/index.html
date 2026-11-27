@@ -52,10 +52,6 @@
       flex-wrap: wrap;
     }
     
-    .nav-title {
-      display: none;
-    }
-    
     .nav-menu {
       display: flex;
       gap: 2rem;
@@ -192,9 +188,9 @@
   <nav>
     <div class="nav-content">
       <ul class="nav-menu">
-        <li><a href="/" class="nav-link" data-page="home">Materiales manipulativos</a></li>
-        <li><a href="/actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
-        <li><a href="/que_son/" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
+        <li><a href="/">Materiales manipulativos</a></li>
+        <li><a href="/actividades_competenciales/">Actividades competenciales</a></li>
+        <li><a href="/que_son/" class="active">¿Qué son las plumiticaciones?</a></li>
       </ul>
     </div>
   </nav>
@@ -229,9 +225,5 @@
       </div>
     </div>
   </main>
-
-  <script>
-    document.querySelector('[data-page="que-son"]').classList.add('active');
-  </script>
 </body>
 </html>

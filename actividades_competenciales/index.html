@@ -207,27 +207,6 @@
       margin: 0.25rem 0 0.25rem 1.5rem;
       line-height: 1.4;
     }
-
-    .hidden {
-      display: none;
-    }
-
-    .back-btn {
-      display: inline-block;
-      margin-bottom: 1rem;
-      padding: 0.5rem 1rem;
-      background: var(--accent);
-      color: white;
-      border-radius: 0.5rem;
-      text-decoration: none;
-      cursor: pointer;
-      border: none;
-      font-size: 1rem;
-    }
-
-    .back-btn:hover {
-      opacity: 0.9;
-    }
   </style>
 </head>
 <body>
@@ -238,9 +217,9 @@
   <nav>
     <div class="nav-content">
       <ul class="nav-menu">
-        <li><a href="/" class="nav-link" data-page="home">Materiales manipulativos</a></li>
-        <li><a href="/actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
-        <li><a href="/que_son/" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
+        <li><a href="/">Materiales manipulativos</a></li>
+        <li><a href="/actividades_competenciales/" class="active">Actividades competenciales</a></li>
+        <li><a href="/que_son/">¿Qué son las plumiticaciones?</a></li>
       </ul>
     </div>
   </nav>
@@ -248,284 +227,20 @@
   <main class="wrap">
     <h1>Actividades Competenciales</h1>
     
-    <div id="selection" class="level-selection">
-      <a href="#primaria" class="level-card" onclick="showLevel('primaria'); return false;">
+    <div class="level-selection">
+      <a href="/actividades_competenciales/primaria/" class="level-card">
         <div class="icon">📚</div>
         <h2>Educación Primaria</h2>
         <p>Competencias específicas de matemáticas para Primaria</p>
         <p style="font-size: 0.9rem; color: var(--accent);">Ver competencias →</p>
       </a>
-      <a href="#secundaria" class="level-card" onclick="showLevel('secundaria'); return false;">
+      <a href="/actividades_competenciales/secundaria/" class="level-card">
         <div class="icon">🎓</div>
         <h2>Educación Secundaria</h2>
         <p>Competencias específicas de matemáticas para Secundaria</p>
         <p style="font-size: 0.9rem; color: var(--accent);">Ver competencias →</p>
       </a>
     </div>
-    
-    <div id="primaria-content" class="hidden">
-      <button class="back-btn" onclick="showSelection()">← Volver a seleccionar nivel</button>
-      <h2 style="text-align: center; color: #1a5f5f;">Educación Primaria</h2>
-      <div id="primaria" class="competencias-grid"></div>
-    </div>
-
-    <div id="secundaria-content" class="hidden">
-      <button class="back-btn" onclick="showSelection()">← Volver a seleccionar nivel</button>
-      <h2 style="text-align: center; color: #1a5f5f;">Educación Secundaria</h2>
-      <div id="secundaria" class="competencias-grid"></div>
-    </div>
   </main>
-
-  <script>
-    const competenciasData = {
-      primaria: [
-        {
-          titulo: "Resolución de problemas",
-          logo: "logo_comp_problemas.jpg",
-          criterios: [
-            {
-              titulo: "1. Interpretar problemas",
-              items: [
-                "1.1. Comprende el enunciado.",
-                "1.2. Representa los datos."
-              ]
-            },
-            {
-              titulo: "2. Resolver problemas",
-              items: [
-                "2.1. Identifica y selecciona estrategias.",
-                "2.2. Obtiene soluciones.",
-                "2.3. Comprueba soluciones.",
-                "2.4. Usa estrategias de cálculo mental."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Razonamiento y prueba",
-          logo: "logo_comp_razonamiento.jpg",
-          criterios: [
-            {
-              titulo: "3. Razonamiento",
-              items: [
-                "3.1. Elabora conjeturas.",
-                "3.2. Plantea variantes de problemas."
-              ]
-            },
-            {
-              titulo: "4. Pensamiento computacional",
-              items: [
-                "4.1. Aplica pensamiento computacional.",
-                "4.2. Usa herramientas tecnológicas."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Conexiones",
-          logo: "logo_comp_conexiones.jpg",
-          criterios: [
-            {
-              titulo: "5. Conexiones intra y extra matemáticas",
-              items: [
-                "5.1. Conexiones dentro de las matemáticas.",
-                "5.2. Conexiones de las matemáticas con otras materias y con la vida cotidiana."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Representación y comunicación",
-          logo: "logo_comp_represent.jpg",
-          criterios: [
-            {
-              titulo: "6. Usa el lenguaje matemático",
-              items: [
-                "6.1. Reconoce y usa el lenguaje matemático.",
-                "6.2. Representa y comunica procesos matemáticos."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Destrezas socioafectivas",
-          logo: "logo_comp_emocional.jpg",
-          criterios: [
-            {
-              titulo: "7. Individual",
-              items: [
-                "7.1. Gestión de emociones propias.",
-                "7.2. Muestra actitud positiva ante las matemáticas y el error."
-              ]
-            },
-            {
-              titulo: "8. Grupal",
-              items: [
-                "8.1. Trabajo en equipo de forma respetuosa.",
-                "8.2. Participa en las tareas asignadas en el trabajo en equipo."
-              ]
-            }
-          ]
-        }
-      ],
-      secundaria: [
-        {
-          titulo: "Resolución de problemas",
-          logo: "logo_comp_problemas.jpg",
-          criterios: [
-            {
-              titulo: "1. Resuelve problemas",
-              items: [
-                "1.1. Comprende el enunciado.",
-                "1.2. Usa herramientas.",
-                "1.3. Obtiene soluciones."
-              ]
-            },
-            {
-              titulo: "2. Comprueba soluciones",
-              items: [
-                "2.1. Comprueba soluciones.",
-                "2.2. Comprueba validez de soluciones."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Razonamiento y prueba",
-          logo: "logo_comp_razonamiento.jpg",
-          criterios: [
-            {
-              titulo: "3. Razonamiento",
-              items: [
-                "3.1. Elabora conjeturas.",
-                "3.2. Plantea variantes de problemas.",
-                "3.3. Usa herramientas tecnológicas."
-              ]
-            },
-            {
-              titulo: "4. Pensamiento computacional",
-              items: [
-                "4.1. Aplica pensamiento computacional.",
-                "4.2. Modeliza a partir de algoritmos."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Conexiones",
-          logo: "logo_comp_conexiones.jpg",
-          criterios: [
-            {
-              titulo: "5. Conexiones dentro de las matemáticas",
-              items: [
-                "5.1. Conecta conocimientos matemáticos.",
-                "5.2. Conecta procesos matemáticos."
-              ]
-            },
-            {
-              titulo: "6. Conexiones fuera de las matemáticas",
-              items: [
-                "6.1. Conecta con la vida cotidiana.",
-                "6.2. Conecta con otras materias.",
-                "6.3. Conoce la contribución de las matemáticas."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Representación y comunicación",
-          logo: "logo_comp_represent.jpg",
-          criterios: [
-            {
-              titulo: "7. Representación",
-              items: [
-                "7.1. Representa conceptos y procesos matemáticos.",
-                "7.2. Utiliza representaciones para resolver problemas."
-              ]
-            },
-            {
-              titulo: "8. Comunicación",
-              items: [
-                "8.1. Comunica conceptos de forma precisa.",
-                "8.2. Reconoce y usa lenguaje matemático."
-              ]
-            }
-          ]
-        },
-        {
-          titulo: "Emocional",
-          logo: "logo_comp_emocional.jpg",
-          criterios: [
-            {
-              titulo: "9. Destrezas personales",
-              items: [
-                "9.1. Gestiona emociones propias y ajenas ante las matemáticas.",
-                "9.1.1. Muestra actitud positiva ante las matemáticas y ante el error."
-              ]
-            },
-            {
-              titulo: "10. Destrezas grupales",
-              items: [
-                "10.1. Colabora de forma activa y construye relaciones.",
-                "10.2. Participa en las tareas asignadas en el trabajo en equipo."
-              ]
-            }
-          ]
-        }
-      ]
-    };
-
-    function showLevel(level) {
-      document.getElementById('selection').classList.add('hidden');
-      document.getElementById('primaria-content').classList.add('hidden');
-      document.getElementById('secundaria-content').classList.add('hidden');
-      
-      if (level === 'primaria') {
-        document.getElementById('primaria-content').classList.remove('hidden');
-      } else {
-        document.getElementById('secundaria-content').classList.remove('hidden');
-      }
-    }
-
-    function showSelection() {
-      document.getElementById('selection').classList.remove('hidden');
-      document.getElementById('primaria-content').classList.add('hidden');
-      document.getElementById('secundaria-content').classList.add('hidden');
-    }
-
-    function renderCompetencias(level) {
-      const container = document.getElementById(level);
-      container.innerHTML = '';
-      
-      competenciasData[level].forEach(competencia => {
-        const card = document.createElement('div');
-        card.className = 'competencia-card';
-        
-        let critieriosHTML = competencia.criterios.map(criterio => `
-          <div class="criterio">
-            <h4 class="criterio-title">${criterio.titulo}</h4>
-            ${criterio.items.map(item => `<div class="criterio-subitem">${item}</div>`).join('')}
-          </div>
-        `).join('');
-        
-        card.innerHTML = `
-          <div class="competencia-header">
-            <img src="${competencia.logo}" alt="${competencia.titulo}" class="competencia-logo">
-            <h3 class="competencia-title">${competencia.titulo}</h3>
-          </div>
-          <div class="competencia-body">
-            ${critieriosHTML}
-          </div>
-        `;
-        
-        container.appendChild(card);
-      });
-    }
-
-    renderCompetencias('primaria');
-    renderCompetencias('secundaria');
-    
-    document.querySelector('[data-page="competencias"]').classList.add('active');
-  </script>
 </body>
 </html>
