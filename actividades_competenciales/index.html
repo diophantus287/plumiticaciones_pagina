@@ -96,37 +96,47 @@
       color: #1a5f5f;
     }
     
-    .level-buttons {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
+    .level-selection {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
       margin: 2rem 0;
-      flex-wrap: wrap;
     }
     
-    .level-btn {
-      padding: 0.75rem 1.5rem;
-      font-size: 1rem;
-      border: 2px solid var(--accent);
+    .level-card {
       background: white;
-      color: var(--accent);
-      border-radius: 0.5rem;
+      border: 2px solid var(--border);
+      border-radius: 1rem;
+      padding: 2rem;
+      text-align: center;
       cursor: pointer;
       transition: all 0.3s;
-      font-weight: 600;
-    }
-    
-    .level-btn:hover, .level-btn.active {
-      background: var(--accent);
-      color: white;
-    }
-    
-    .content {
-      display: none;
-    }
-    
-    .content.active {
+      text-decoration: none;
+      color: inherit;
       display: block;
+    }
+    
+    .level-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    }
+    
+    .level-card h2 {
+      margin: 0 0 1rem;
+      color: #1a5f5f;
+      font-size: 1.5rem;
+    }
+    
+    .level-card p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    
+    .level-card .icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
     }
     
     .competencias-grid {
@@ -197,6 +207,27 @@
       margin: 0.25rem 0 0.25rem 1.5rem;
       line-height: 1.4;
     }
+
+    .hidden {
+      display: none;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: 0.5rem 1rem;
+      background: var(--accent);
+      color: white;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-size: 1rem;
+    }
+
+    .back-btn:hover {
+      opacity: 0.9;
+    }
   </style>
 </head>
 <body>
@@ -207,9 +238,9 @@
   <nav>
     <div class="nav-content">
       <ul class="nav-menu">
-        <li><a href="../" class="nav-link" data-page="home">Materiales manipulativos</a></li>
-        <li><a href="./" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
-        <li><a href="../que_son/" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
+        <li><a href="/" class="nav-link" data-page="home">Materiales manipulativos</a></li>
+        <li><a href="/actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
+        <li><a href="/que_son/" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
       </ul>
     </div>
   </nav>
@@ -217,13 +248,32 @@
   <main class="wrap">
     <h1>Actividades Competenciales</h1>
     
-    <div class="level-buttons">
-      <button class="level-btn active" data-level="primaria">Educación Primaria</button>
-      <button class="level-btn" data-level="secundaria">Educación Secundaria</button>
+    <div id="selection" class="level-selection">
+      <a href="#primaria" class="level-card" onclick="showLevel('primaria'); return false;">
+        <div class="icon">📚</div>
+        <h2>Educación Primaria</h2>
+        <p>Competencias específicas de matemáticas para Primaria</p>
+        <p style="font-size: 0.9rem; color: var(--accent);">Ver competencias →</p>
+      </a>
+      <a href="#secundaria" class="level-card" onclick="showLevel('secundaria'); return false;">
+        <div class="icon">🎓</div>
+        <h2>Educación Secundaria</h2>
+        <p>Competencias específicas de matemáticas para Secundaria</p>
+        <p style="font-size: 0.9rem; color: var(--accent);">Ver competencias →</p>
+      </a>
     </div>
     
-    <div id="primaria" class="content active"></div>
-    <div id="secundaria" class="content"></div>
+    <div id="primaria-content" class="hidden">
+      <button class="back-btn" onclick="showSelection()">← Volver a seleccionar nivel</button>
+      <h2 style="text-align: center; color: #1a5f5f;">Educación Primaria</h2>
+      <div id="primaria" class="competencias-grid"></div>
+    </div>
+
+    <div id="secundaria-content" class="hidden">
+      <button class="back-btn" onclick="showSelection()">← Volver a seleccionar nivel</button>
+      <h2 style="text-align: center; color: #1a5f5f;">Educación Secundaria</h2>
+      <div id="secundaria" class="competencias-grid"></div>
+    </div>
   </main>
 
   <script>
@@ -425,6 +475,24 @@
       ]
     };
 
+    function showLevel(level) {
+      document.getElementById('selection').classList.add('hidden');
+      document.getElementById('primaria-content').classList.add('hidden');
+      document.getElementById('secundaria-content').classList.add('hidden');
+      
+      if (level === 'primaria') {
+        document.getElementById('primaria-content').classList.remove('hidden');
+      } else {
+        document.getElementById('secundaria-content').classList.remove('hidden');
+      }
+    }
+
+    function showSelection() {
+      document.getElementById('selection').classList.remove('hidden');
+      document.getElementById('primaria-content').classList.add('hidden');
+      document.getElementById('secundaria-content').classList.add('hidden');
+    }
+
     function renderCompetencias(level) {
       const container = document.getElementById(level);
       container.innerHTML = '';
@@ -453,17 +521,6 @@
         container.appendChild(card);
       });
     }
-
-    document.querySelectorAll('.level-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
-        document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
-        
-        const level = e.target.dataset.level;
-        e.target.classList.add('active');
-        document.getElementById(level).classList.add('active');
-      });
-    });
 
     renderCompetencias('primaria');
     renderCompetencias('secundaria');

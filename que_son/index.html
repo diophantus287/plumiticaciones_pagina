@@ -99,7 +99,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 2rem;
-      align-items: center;
+      align-items: flex-start;
       background: white;
       border: 1px solid var(--border);
       border-radius: 1rem;
@@ -120,7 +120,7 @@
       justify-content: center;
       overflow: hidden;
       background: #f9fafb;
-      min-height: 300px;
+      min-height: 350px;
     }
     
     .image-section img {
@@ -141,9 +141,9 @@
     }
     
     .text-section h2 {
-      margin: 0 0 1rem;
+      margin: 0 0 1.5rem;
       color: #1a5f5f;
-      font-size: 1.5rem;
+      font-size: 1.3rem;
     }
     
     .text-section p {
@@ -160,6 +160,28 @@
       color: #2563eb;
       font-weight: 600;
     }
+
+    .summary-box {
+      background: #f0f7ff;
+      border-left: 4px solid #2563eb;
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 0.5rem;
+    }
+
+    .summary-box strong {
+      color: #1a5f5f;
+    }
+
+    ul {
+      margin: 0.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    ul li {
+      margin: 0.5rem 0;
+      line-height: 1.6;
+    }
   </style>
 </head>
 <body>
@@ -170,9 +192,9 @@
   <nav>
     <div class="nav-content">
       <ul class="nav-menu">
-        <li><a href="../" class="nav-link" data-page="home">Materiales manipulativos</a></li>
-        <li><a href="../actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
-        <li><a href="./" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
+        <li><a href="/" class="nav-link" data-page="home">Materiales manipulativos</a></li>
+        <li><a href="/actividades_competenciales/" class="nav-link" data-page="competencias">Actividades competenciales</a></li>
+        <li><a href="/que_son/" class="nav-link" data-page="que-son">¿Qué son las plumiticaciones?</a></li>
       </ul>
     </div>
   </nav>
@@ -186,15 +208,24 @@
       </div>
       
       <div class="text-section">
-        <h2>Nuestro Objetivo</h2>
+        <h2>Un Enfoque Innovador para las Matemáticas</h2>
         
-        <p>Las plumiticaciones son un enfoque innovador diseñado para <span class="highlight">despertar el interés de los alumnos por las matemáticas</span> de forma dinámica y participativa.</p>
-        
-        <p>Nuestro principal objetivo es que el aprendizaje matemático sea vivencial y significativo, utilizando <span class="highlight">materiales manipulativos</span> que permiten a los estudiantes experimentar las matemáticas de forma táctil y visual.</p>
-        
-        <p>A través de estas actividades, los alumnos no solo aprenden conceptos matemáticos, sino que desarrollan competencias clave como el <span class="highlight">razonamiento</span>, la <span class="highlight">resolución de problemas</span> y el <span class="highlight">pensamiento creativo</span>.</p>
-        
-        <p>Creemos que cuando los estudiantes pueden <span class="highlight">tocar, manipular y experimentar</span> con las matemáticas, el aprendizaje se vuelve más profundo, duradero y, sobre todo, ¡más divertido!</p>
+        <div class="summary-box">
+          <strong>Objetivo Principal:</strong> Despertar el interés y la pasión de los alumnos por las matemáticas a través de experiencias vivenciales y manipulativas.
+        </div>
+
+        <p>Las plumiticaciones son un <span class="highlight">enfoque educativo revolucionario</span> que transforma la forma en que los estudiantes aprenden matemáticas. No se trata solo de números y fórmulas, sino de una experiencia práctica donde los alumnos pueden <span class="highlight">tocar, manipular y experimentar</span> los conceptos matemáticos.</p>
+
+        <p><strong>¿Cómo funcionan?</strong></p>
+        <ul>
+          <li>🧩 Uso de <span class="highlight">materiales manipulativos</span> que hacen tangibles los conceptos abstractos</li>
+          <li>🧠 Desarrollo de <span class="highlight">razonamiento lógico</span> y <span class="highlight">pensamiento crítico</span></li>
+          <li>🎯 Resolución de <span class="highlight">problemas reales</span> mediante investigación y experimentación</li>
+          <li>🤝 Trabajo colaborativo que desarrolla <span class="highlight">competencias socioafectivas</span></li>
+          <li>✨ Conexión de las matemáticas con <span class="highlight">la vida cotidiana</span> y otras disciplinas</li>
+        </ul>
+
+        <p>Creemos que cuando los estudiantes pueden experimentar las matemáticas de forma interactiva y significativa, el aprendizaje se vuelve más profundo, duradero y, sobre todo, ¡más motivador!</p>
       </div>
     </div>
   </main>
