@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Actividades Competenciales - Plumiticaciones</title>
+  <title>Actividades Competenciales - Secundaria - Plumiticaciones</title>
   <link rel="icon" href="../static/plumi_favicon.ico" sizes="any">
   <style>
     :root {
@@ -13,7 +13,6 @@
       --muted: #6b7280;
       --border: #d1d5db;
       --accent: #2563eb;
-      --tag: #e0ecff;
     }
     * { box-sizing: border-box; }
     body {
@@ -51,10 +50,6 @@
       gap: 2rem;
       padding: 1rem;
       flex-wrap: wrap;
-    }
-    
-    .nav-title {
-      display: none;
     }
     
     .nav-menu {
@@ -95,48 +90,27 @@
       text-align: center;
       color: #1a5f5f;
     }
-    
-    .level-selection {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2rem;
-      margin: 2rem 0;
-    }
-    
-    .level-card {
-      background: white;
-      border: 2px solid var(--border);
-      border-radius: 1rem;
-      padding: 2rem;
+
+    h2 {
       text-align: center;
-      cursor: pointer;
-      transition: all 0.3s;
-      text-decoration: none;
-      color: inherit;
-      display: block;
-    }
-    
-    .level-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-4px);
-      box-shadow: 0 4px 12px rgba(0,0,0,.1);
-    }
-    
-    .level-card h2 {
-      margin: 0 0 1rem;
       color: #1a5f5f;
-      font-size: 1.5rem;
+      margin-top: 2rem;
     }
     
-    .level-card p {
-      margin: 0 0 1rem;
-      color: var(--muted);
-      line-height: 1.6;
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      padding: 0.5rem 1rem;
+      background: var(--accent);
+      color: white;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: opacity 0.3s;
     }
-    
-    .level-card .icon {
-      font-size: 3rem;
-      margin-bottom: 1rem;
+
+    .back-link:hover {
+      opacity: 0.9;
     }
     
     .competencias-grid {
@@ -211,7 +185,7 @@
 </head>
 <body>
   <a href="/" style="display: block; text-decoration: none;">
-    <img class="banner" src="../plumi_banner_reduc.jpg" alt="Plumiticaciones">
+    <img class="banner" src="../../plumi_banner_reduc.jpg" alt="Plumiticaciones">
   </a>
   
   <nav>
@@ -219,27 +193,119 @@
       <ul class="nav-menu">
         <li><a href="/">Materiales manipulativos</a></li>
         <li><a href="/actividades_competenciales/" class="active">Actividades competenciales</a></li>
+        <li><a href="/referencias/">Referencias</a></li>
         <li><a href="/que_son/">¿Qué son las plumiticaciones?</a></li>
       </ul>
     </div>
   </nav>
   
   <main class="wrap">
-    <h1>Actividades Competenciales</h1>
+    <h1>Educación Secundaria</h1>
+    <h2>Competencias específicas de matemáticas</h2>
     
-    <div class="level-selection">
-      <a href="/actividades_competenciales/primaria/" class="level-card">
-        <div class="icon">📚</div>
-        <h2>Educación Primaria</h2>
-        <p>Competencias específicas de matemáticas para Primaria</p>
-        <p style="font-size: 0.9rem; color: var(--accent);">Ver competencias →</p>
-      </a>
-      <a href="/actividades_competenciales/secundaria/" class="level-card">
-        <div class="icon">🎓</div>
-        <h2>Educación Secundaria</h2>
-        <p>Competencias específicas de matemáticas para Secundaria</p>
-        <p style="font-size: 0.9rem; color: var(--accent);">Ver competencias →</p>
-      </a>
+    <div class="competencias-grid">
+      <!-- Resolución de problemas -->
+      <div class="competencia-card">
+        <div class="competencia-header">
+          <img src="./logo_comp_problemas.jpg" alt="Resolución de problemas" class="competencia-logo">
+          <h3 class="competencia-title">Resolución de problemas</h3>
+        </div>
+        <div class="competencia-body">
+          <div class="criterio">
+            <h4 class="criterio-title">1. Resuelve problemas</h4>
+            <div class="criterio-subitem">1.1. Comprende el enunciado.</div>
+            <div class="criterio-subitem">1.2. Usa herramientas.</div>
+            <div class="criterio-subitem">1.3. Obtiene soluciones.</div>
+          </div>
+          <div class="criterio">
+            <h4 class="criterio-title">2. Comprueba soluciones</h4>
+            <div class="criterio-subitem">2.1. Comprueba soluciones.</div>
+            <div class="criterio-subitem">2.2. Comprueba validez de soluciones.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Razonamiento y prueba -->
+      <div class="competencia-card">
+        <div class="competencia-header">
+          <img src="./logo_comp_razonamiento.jpg" alt="Razonamiento y prueba" class="competencia-logo">
+          <h3 class="competencia-title">Razonamiento y prueba</h3>
+        </div>
+        <div class="competencia-body">
+          <div class="criterio">
+            <h4 class="criterio-title">3. Razonamiento</h4>
+            <div class="criterio-subitem">3.1. Elabora conjeturas.</div>
+            <div class="criterio-subitem">3.2. Plantea variantes de problemas.</div>
+            <div class="criterio-subitem">3.3. Usa herramientas tecnológicas.</div>
+          </div>
+          <div class="criterio">
+            <h4 class="criterio-title">4. Pensamiento computacional</h4>
+            <div class="criterio-subitem">4.1. Aplica pensamiento computacional.</div>
+            <div class="criterio-subitem">4.2. Modeliza a partir de algoritmos.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Conexiones -->
+      <div class="competencia-card">
+        <div class="competencia-header">
+          <img src="./logo_comp_conexiones.jpg" alt="Conexiones" class="competencia-logo">
+          <h3 class="competencia-title">Conexiones</h3>
+        </div>
+        <div class="competencia-body">
+          <div class="criterio">
+            <h4 class="criterio-title">5. Conexiones dentro de las matemáticas</h4>
+            <div class="criterio-subitem">5.1. Conecta conocimientos matemáticos.</div>
+            <div class="criterio-subitem">5.2. Conecta procesos matemáticos.</div>
+          </div>
+          <div class="criterio">
+            <h4 class="criterio-title">6. Conexiones fuera de las matemáticas</h4>
+            <div class="criterio-subitem">6.1. Conecta con la vida cotidiana.</div>
+            <div class="criterio-subitem">6.2. Conecta con otras materias.</div>
+            <div class="criterio-subitem">6.3. Conoce la contribución de las matemáticas.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Representación y comunicación -->
+      <div class="competencia-card">
+        <div class="competencia-header">
+          <img src="./logo_comp_represent.jpg" alt="Representación y comunicación" class="competencia-logo">
+          <h3 class="competencia-title">Representación y comunicación</h3>
+        </div>
+        <div class="competencia-body">
+          <div class="criterio">
+            <h4 class="criterio-title">7. Representación</h4>
+            <div class="criterio-subitem">7.1. Representa conceptos y procesos matemáticos.</div>
+            <div class="criterio-subitem">7.2. Utiliza representaciones para resolver problemas.</div>
+          </div>
+          <div class="criterio">
+            <h4 class="criterio-title">8. Comunicación</h4>
+            <div class="criterio-subitem">8.1. Comunica conceptos de forma precisa.</div>
+            <div class="criterio-subitem">8.2. Reconoce y usa lenguaje matemático.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Emocional -->
+      <div class="competencia-card">
+        <div class="competencia-header">
+          <img src="./logo_comp_emocional.jpg" alt="Emocional" class="competencia-logo">
+          <h3 class="competencia-title">Emocional</h3>
+        </div>
+        <div class="competencia-body">
+          <div class="criterio">
+            <h4 class="criterio-title">9. Destrezas personales</h4>
+            <div class="criterio-subitem">9.1. Gestiona emociones propias y ajenas ante las matemáticas.</div>
+            <div class="criterio-subitem">9.1.1. Muestra actitud positiva ante las matemáticas y ante el error.</div>
+          </div>
+          <div class="criterio">
+            <h4 class="criterio-title">10. Destrezas grupales</h4>
+            <div class="criterio-subitem">10.1. Colabora de forma activa y construye relaciones.</div>
+            <div class="criterio-subitem">10.2. Participa en las tareas asignadas en el trabajo en equipo.</div>
+          </div>
+        </div>
+      </div>
     </div>
   </main>
 </body>

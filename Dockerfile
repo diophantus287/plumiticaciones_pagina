@@ -6,3 +6,4 @@ COPY static /usr/share/nginx/html/static
 
 COPY actividades_competenciales /usr/share/nginx/html/actividades_competenciales
 COPY que_son /usr/share/nginx/html/que_son
+COPY referencias /usr/share/nginx/html/referencias

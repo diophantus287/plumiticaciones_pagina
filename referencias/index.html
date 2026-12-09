@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Referencias - Plumiticaciones</title>
+  <link rel="icon" href="../static/plumi_favicon.ico" sizes="any">
+  <style>
+    :root {
+      --bg: #EFEFF3;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #d1d5db;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .banner { 
+      display: block; 
+      width: 45%; 
+      min-width: 180px; 
+      height: auto; 
+      margin: 1rem auto;
+      cursor: pointer;
+    }
+    .banner:hover { opacity: 0.9; }
+    @media (max-width: 779px) {
+      .banner { width: 90%; min-width: 0; }
+    }
+    
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 0;
+      margin: 0;
+    }
+    
+    .nav-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+    
+    .nav-menu {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+    
+    .nav-menu a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      padding-bottom: 0.25rem;
+      transition: color 0.3s;
+    }
+    
+    .nav-menu a:hover {
+      color: var(--accent);
+    }
+    
+    .nav-menu a.active {
+      color: #1a5f5f;
+      border-bottom: 3px solid #1a5f5f;
+    }
+    
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    
+    h1 { 
+      margin: 1.5rem 0 1rem;
+      text-align: center;
+      color: #1a5f5f;
+    }
+    
+    .content-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0,0,0,.04);
+    }
+    
+    @media (max-width: 768px) {
+      .content-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+    
+    .image-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: white;
+    }
+    
+    .image-section img {
+      width: 60%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+    
+
+    
+    .text-section {
+      padding: 2rem;
+    }
+    
+    .text-section h2 {
+      margin: 0 0 1.5rem;
+      color: #1a5f5f;
+      font-size: 1.3rem;
+    }
+    
+    .text-section p {
+      margin: 0 0 1rem;
+      line-height: 1.8;
+      color: var(--text);
+    }
+    
+    .text-section p:last-child {
+      margin-bottom: 0;
+    }
+    
+
+    .resource-section { background: white; border: 1px solid var(--border); border-radius: 1rem; padding: 1.5rem 2rem; margin: 1rem 0; }
+    .resource-section h2 { color: #1a5f5f; font-size: 1.3rem; margin: 0 0 1rem; }
+    .resource-section ul { list-style: none; padding: 0; margin: 0; }
+    .resource-section li { line-height: 1.65; padding: .8rem 0; border-top: 1px solid #e5e7eb; overflow-wrap: anywhere; }
+    .resource-section li:first-child { border-top: 0; padding-top: 0; }
+    .resource-section li:last-child { padding-bottom: 0; }
+    .resource-section a { color: #1a5f5f; font-weight: 600; text-underline-offset: 3px; }
+    .resource-section a:hover { color: var(--accent); }
+    @media (max-width: 600px) { .resource-section { padding: 1rem; } .nav-menu { gap: 1rem; justify-content: center; } }
+  </style>
+</head>
+<body>
+  <a href="/" style="display: block; text-decoration: none;">
+    <img class="banner" src="../plumi_banner_reduc.jpg" alt="Plumiticaciones">
+  </a>
+  
+  <nav>
+    <div class="nav-content">
+      <ul class="nav-menu">
+        <li><a href="/">Materiales manipulativos</a></li>
+        <li><a href="/actividades_competenciales/">Actividades competenciales</a></li>
+        <li><a href="/referencias/" class="active" aria-current="page">Referencias</a></li>
+        <li><a href="/que_son/">¿Qué son las plumiticaciones?</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+  <main class="wrap">
+    <h1>Referencias</h1>
+    <section class="resource-section">
+      <h2>Sitios donde encontrar actividades ricas de matemáticas para llevar al aula</h2>
+      <ul>
+        <li><a href="https://serveiseducatius.xtec.cat/cesire/category/matematiques/" target="_blank" rel="noopener noreferrer">Creamat</a>: Servicio educativo del <strong>Departament d’Educació de Catalunya</strong> que ofrece recursos, formación y propuestas didácticas para la enseñanza de las matemáticas, desde Infantil hasta Secundaria, con un enfoque competencial y práctico para el aula.</li>
+        <li><a href="https://www.ull.es/portal/cienciaull/proyectamates/" target="_blank" rel="noopener noreferrer">ProyectaMates</a>: Tiene como finalidad <strong>potenciar el uso del razonamiento lógico y la resolución de problemas en el alumnado</strong>, concretamente, en los niveles de 3º a 6º de Educación Primaria y 1º y 2º de Educación Secundaria Obligatoria.</li>
+        <li><a href="https://sites.google.com/xtec.cat/cesire-matematiques-campanyes/laboratori-de-matem%C3%A0tiques" target="_blank" rel="noopener noreferrer">Laboratorio de Matemáticas de Creamat</a>: Actividades con materiales manipulativos.</li>
+        <li><a href="https://www.chicos.net/bebras/bebras_argentina_materiales.html" target="_blank" rel="noopener noreferrer">Desafío Bebras Argentina</a>: Actividades de pensamiento computacional.</li>
+        <li><a href="https://www.educa2.madrid.org/web/sherrerogalan" target="_blank" rel="noopener noreferrer">Sara Herrero Galán</a>: En esta web se organizan ideas y recursos matemáticos utilizados a lo largo del tiempo, tanto los más útiles en el día a día como aquellos que han quedado más olvidados.</li>
+      </ul>
+    </section>
+    <section class="resource-section">
+      <h2>Actividades competenciales</h2>
+      <ul>
+        <li><a href="https://nrich.maths.org/" target="_blank" rel="noopener noreferrer">NRICH Maths</a>: Fuente con múltiples recursos para alumnos de primaria y secundaria.</li>
+        <li><a href="https://robertkaplinsky.com/tag/open-middle-math-depth-of-knowledge-matrix/" target="_blank" rel="noopener noreferrer">Robert Kaplinsky</a>: Tablas organizadas por curso o área con múltiples ejercicios de interés.</li>
+        <li><a href="https://elementarymath.edc.org/math-library/" target="_blank" rel="noopener noreferrer">Elementarymath</a>: Librería con actividades para primaria.</li>
+        <li><a href="https://talkingmathwithkids.com/wodb-about/" target="_blank" rel="noopener noreferrer">El intruso</a>: Multitud de actividades del intruso, de la página <a href="https://talkingmathwithkids.com/" target="_blank" rel="noopener noreferrer">Talking Maths with Kids</a>.</li>
+        <li><a href="https://www.stem.org.uk/secondary/resources/collections/maths/secondary-maths" target="_blank" rel="noopener noreferrer">STEM Maths</a></li>
+        <li><a href="https://resolve.edu.au/" target="_blank" rel="noopener noreferrer">reSolve</a></li>
+      </ul>
+    </section>
+    <section class="resource-section">
+      <h2>Puzzles</h2>
+      <ul>
+        <li><a href="https://mathforlove.com/" target="_blank" rel="noopener noreferrer">Math for Love</a></li>
+        <li><a href="https://jrmf.org/" target="_blank" rel="noopener noreferrer">Julia Robinson Mathematics Festival</a></li>
+        <li><a href="https://classplayground.com/" target="_blank" rel="noopener noreferrer">Class Playground</a></li>
+        <li><a href="https://www.cambridgemaths.org/for-teachers-and-practitioners/coffeepods/" target="_blank" rel="noopener noreferrer">Cambridge Maths – Coffeepods</a></li>
+        <li><a href="https://www.youcubed.org" target="_blank" rel="noopener noreferrer">Youcubed</a>: Jo Boaler, complementada con <a href="https://www.youtube.com/watch?v=hKmypL2yQAI" target="_blank" rel="noopener noreferrer">esta charla</a>.</li>
+      </ul>
+    </section>
+    <section class="resource-section">
+      <h2>El PCT en otras comunidades</h2>
+      <ul>
+        <li><a href="https://www.educacionfpydeportes.gob.es/inee/pct-refuerzo-competencia-matematica.html" target="_blank" rel="noopener noreferrer">Ministerio de Educación</a></li>
+        <li><a href="https://intef.es/recursos-educativos/pct-matematicas/" target="_blank" rel="noopener noreferrer">REA del INTEF</a></li>
+        <li><a href="https://planesmejora.catedu.es/arcomat/" target="_blank" rel="noopener noreferrer">Aragón – ARCOMAT</a></li>
+        <li><a href="https://educacion.castillalamancha.es/centros-educativos/innovacion-educativa/competencia-matematica" target="_blank" rel="noopener noreferrer">Castilla-La Mancha</a></li>
+        <li><a href="https://sites.google.com/educarex.es/ucalem/programas/educamatex" target="_blank" rel="noopener noreferrer">Extremadura – EDUCAMATEX</a></li>
+        <li><a href="https://www.educa.jcyl.es/es/temas/calidad-evaluacion/plan-mejora-matematicas/educacion-secundaria/programa-experimental-mejora-razonamiento-ensenanza-matemat" target="_blank" rel="noopener noreferrer">Programa Razonamiento Matemático Castilla y León</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
